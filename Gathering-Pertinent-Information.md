@@ -12,7 +12,7 @@
 |1|* DC  motor|                  |
 |  |* Two small gear wheels|      |
 |  | * Four big gear wheels|      |
-|  | * One Lippo battery|         |
+|  | * One Lippo battery|         |https://youtu.be/lx8DbWkfk_w|
 |  | * Wires for connection|     |
 |  | * Arms of Robot|          |
 |  | * Switch|                 |
@@ -20,7 +20,7 @@
 |2|* PVC foam cutout|          |
 | |* Pulley|               |
 | |* Wires|                |
-| |* Shaft|                |
+| |* Shaft|                |https://youtu.be/wf1PnkOjXMw|
 | |* White straw|           |
 | |* Stoppers|              |
 | |* AA battery and holder| |
@@ -30,7 +30,7 @@
 |3|* Gear|             |
 | |* Servo motor|           |
 | |* Circuit|          |
-| |* Wire|             |
+| |* Wire|             |https://youtu.be/LDC5t2SaqJ8|
 | |* Motor shaft|      | 
 | |* Glue|              |
 | |* Plastic|           |
@@ -42,7 +42,7 @@
 | |* Motor driver|          |
 | |* Stable multibrator|    |
 | |* PCB holder|            |
-| |* Resistor|               |
+| |* Resistor|               |https://youtu.be/LDC5t2SaqJ8|
 | |* Capacitor|             |
 | |* IC base|                |
 | |   |     |    |          
@@ -50,14 +50,14 @@
 | |* DC motor|             |
 | |* Motor speed controller| |
 | |* Battery and cap|        |
-| |* Electric casing|        |
+| |* Electric casing|        |https://youtu.be/9FPqjhlphEw|
 | |* Waste pen|               |
 | |* Rope|                     |
 | |* Glue|                    |
 | |   | | |    
 |6|* Card board|               |
 | |* DC motor|             |
-| |* Glue|             | 
+| |* Glue|             | https://youtu.be/x2iWCZMh7Zw|
 | |* Wire|              |
 | |* Battery|           |
 | |* Cables|             |
@@ -66,14 +66,14 @@
 | |* Double shaft DC motor|    |
 | |* Switch|                   |
 | |* AA battery and holder|     |
-| |* Stopper|                   |
+| |* Stopper|                   |https://youtu.be/YE5flrPkHcw|
 | |* Sand paper|                |
 | |* Shaft|                     |
 | |* Pulley|                    |
 | |     |      |         |
 |8|* Card board|             |
 | |* DC motor|               |
-| |* Cable|                  |
+| |* Cable|                  |https://youtu.be/9A9vKCtj04w|
 | |* Glue|                    |
 | |* Wire|                    |
 | |* Battery|               |
